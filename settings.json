@@ -1,12 +1,12 @@
 {
-  "name": "AFK Bot",
+  "name": "worm 12",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "Wormplayer69",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
+    "ip": "battleworld.playwithbao.com",
     "port": 27586,
     "version": "",
     "try-creative": false
@@ -20,14 +20,14 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "chalol790"
     },
     "anti-afk": {
       "enabled": true,
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
+      "enabled": false,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
@@ -45,7 +45,7 @@
     "enabled": true,
     "circle-walk": {
       "enabled": true,
-      "radius": 4,
+      "radius": 40,
       "speed": 3000
     },
     "look-around": {
